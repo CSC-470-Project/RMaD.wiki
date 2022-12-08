@@ -67,7 +67,7 @@ This is the backend code of our UI to users.  The UxForm class is a partial clas
 
 ### Form1
 
-This is the backend code for our login screen.  This will have the username, password, submit, create an account, and help.  Methods in here will check if the login is valid, have encrypted credentials, check API and pull data, and load the UI forms. This application uses [argon2](https://github.com/mheyman/Isopoh.Cryptography.Argon2) for its encryption.
+This is the backend code for our login screen.  This will have the username, password, submit, create an account, and help.  Methods in here will check if the login is valid, have encrypted credentials, check API and pull data, and load the UI forms. This application uses [bcrypt](https://cmatskas.com/a-simple-net-password-hashing-implementation-using-bcrypt/) for its encryption.
 
 ### AddShipment
 
@@ -75,7 +75,7 @@ This code is a C# Windows Forms application that allows a user to add a shipment
 
 ### CreateAccount
 
-This code defines a partial class called CreateAccount, which is used to create a new account in some sort of application. The class defines a number of user interface elements, such as labels and text boxes, which are used to collect information from the user. The user can submit the information by clicking the "Submit" button or cancel the operation by clicking the "Cancel" button.
+This code defines a partial class called CreateAccount, which is used to create a new account. The class defines a number of user interface elements, such as labels and text boxes, which are used to collect information from the user. The user can submit the information by clicking the "Submit" button or cancel the operation by clicking the "Cancel" button.
 
 ### Authentication
 
