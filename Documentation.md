@@ -56,6 +56,37 @@ The System.Threading.Tasks library is a part of the .NET framework that provides
 
 The System.Windows.Forms namespace contains classes for creating Windows-based applications that take full advantage of the rich user interface features available in the Microsoft Windows operating system. These classes include various types of controls, such as buttons, labels, and text boxes, that enable users to enter, manipulate, and view data. The namespace also includes classes for managing common dialog boxes, such as those used for file open and save operations, as well as classes for printing documents and graphics. In short, System.Windows.Forms provides a comprehensive set of tools for building user-friendly Windows applications in C#.  reference to the library [here](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms?view=windowsdesktop-7.0).
 
+###Google.Apis.Auth.OAuth2
+
+The Google.Apis.Auth.OAuth2 package is a C# package that provides classes and methods for authenticating with Google APIs using OAuth 2.0. OAuth 2.0 is an open standard for authorization that enables applications to securely access resources from Google and other services.
+
+To use the Google.Apis.Auth.OAuth2 package, a developer must first create a Google API project and enable the API(s) that they want to use. They can then use the package to authenticate with the API(s) and access the authorized resources.
+
+The package provides classes for representing OAuth 2.0 credentials, such as ClientSecrets and UserCredential. It also provides methods for performing common tasks related to OAuth 2.0 authentication, such as generating authorization URLs and exchanging authorization codes for access tokens. reference to the library is [here](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth).
+
+###Google.Apis.Calendar.v3 
+
+The Google.Apis.Calendar.v3 package is a C# package that provides classes and methods for interacting with the Google Calendar API. The Google Calendar API allows developers to integrate their applications with Google Calendar, allowing them to create, read, update, and delete events on a user's Google Calendar.
+
+The Google.Apis.Calendar.v3 package provides classes for representing the various data types used by the Calendar API, such as Event, Calendar, and CalendarList. It also provides classes for representing the various requests and responses used by the API, such as EventsResource, CalendarsResource, and CalendarListResource. These classes can be used to construct requests to the API and interpret the responses returned by the API.
+
+In addition, the package provides a CalendarService class that can be used to access the API's various endpoints and perform actions on a user's calendar. For example, the CalendarService class provides methods for creating, updating, and deleting events, as well as methods for managing calendars and calendar lists. reference to the library is [here](https://googleapis.dev/dotnet/Google.Apis.Calendar.v3/latest/api/Google.Apis.Calendar.v3.html).
+
+###Google.Apis.Calendar.v3.Data
+
+The Google.Apis.Calendar.v3.Data package is a C# package that provides classes for representing the data types used by the Google Calendar API. The Google Calendar API allows developers to integrate their applications with Google Calendar, allowing them to create, read, update, and delete events on a user's Google Calendar.
+
+The Google.Apis.Calendar.v3.Data package provides classes for representing the various data types used by the Calendar API, such as Event, Calendar, and CalendarList. These classes define the structure of the data returned by the API and can be used to access the data in a strongly-typed manner.
+
+For example, an Event class may have properties such as Summary, Start, and End, which correspond to the summary, start time, and end time of an event on a user's calendar. A Calendar class may have properties such as Summary and TimeZone, which correspond to the summary and time zone of a calendar. reference to the library [here](https://googleapis.dev/dotnet/Google.Apis.Calendar.v3/latest/api/Google.Apis.Calendar.v3.Data.html).
+
+###Google.Apis.Services
+The Google.Apis.Services package is a C# package that provides a base class for accessing Google APIs. The package provides a BaseClientService class that can be used as the base class for a service that accesses a specific Google API.
+
+To use the BaseClientService class, a developer must create a class that derives from BaseClientService and provides the appropriate configuration for accessing the API. This derived class can then be used to access the API's various endpoints and perform actions on the API.
+
+The BaseClientService class provides methods for executing HTTP requests to the API, such as Get, Post, Put, and Delete. It also provides methods for paginating through large result sets returned by the API, such as ListNext and ListAll.  reference to the library [here](https://developers.google.com/apis-explorer)
+
 # Classes 
 ### RMaD
 
@@ -94,6 +125,13 @@ The DatabaseAccess class has a constructor that creates a new SQLiteConnection a
 The PasswordEncryptor class is a static class that provides a method for encrypting a string using the MD5 hash algorithm. It has one public method, MD5Hash(), which takes a string as input and returns an encrypted version of that string.
 
 The MD5Hash() method uses the MD5CryptoServiceProvider class to create an instance of the MD5 hash algorithm. It then computes the hash of the input string and returns it as a string of hexadecimal digits. This method can be used to securely encrypt a user's password before storing it in a database.
+
+###CalendarService
+
+This class uses the Google Calendar API to access and display events from a user's Google Calendar. The program first authenticates the user's credentials using a private key file, and then uses the authenticated credentials to create an instance of the CalendarService class. This CalendarService instance is then used to retrieve a list of events from the user's "primary" calendar, and the details of each event are printed to the console.
+
+The program also includes a CalendarInvite class, which provides a CreateShippingEvent method that can be used to create a new event representing a shipment. This method takes several arguments specifying details about the shipment, such as the tracking number, shipping date, and delivery date, and returns an instance of the Event class representing the new event.
+
 
 ### Shipment
 
