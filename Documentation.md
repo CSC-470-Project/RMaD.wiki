@@ -126,7 +126,7 @@ The PasswordEncryptor class is a static class that provides a method for encrypt
 
 The MD5Hash() method uses the MD5CryptoServiceProvider class to create an instance of the MD5 hash algorithm. It then computes the hash of the input string and returns it as a string of hexadecimal digits. This method can be used to securely encrypt a user's password before storing it in a database.
 
-###CalendarService
+### CalendarService
 
 This class uses the Google Calendar API to access and display events from a user's Google Calendar. The program first authenticates the user's credentials using a private key file, and then uses the authenticated credentials to create an instance of the CalendarService class. This CalendarService instance is then used to retrieve a list of events from the user's "primary" calendar, and the details of each event are printed to the console.
 
