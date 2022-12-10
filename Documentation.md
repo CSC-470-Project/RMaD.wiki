@@ -56,7 +56,7 @@ The System.Threading.Tasks library is a part of the .NET framework that provides
 
 The System.Windows.Forms namespace contains classes for creating Windows-based applications that take full advantage of the rich user interface features available in the Microsoft Windows operating system. These classes include various types of controls, such as buttons, labels, and text boxes, that enable users to enter, manipulate, and view data. The namespace also includes classes for managing common dialog boxes, such as those used for file open and save operations, as well as classes for printing documents and graphics. In short, System.Windows.Forms provides a comprehensive set of tools for building user-friendly Windows applications in C#.  reference to the library [here](https://learn.microsoft.com/en-us/dotnet/api/system.windows.forms?view=windowsdesktop-7.0).
 
-###Google.Apis.Auth.OAuth2
+### Google.Apis.Auth.OAuth2
 
 The Google.Apis.Auth.OAuth2 package is a C# package that provides classes and methods for authenticating with Google APIs using OAuth 2.0. OAuth 2.0 is an open standard for authorization that enables applications to securely access resources from Google and other services.
 
@@ -64,7 +64,7 @@ To use the Google.Apis.Auth.OAuth2 package, a developer must first create a Goog
 
 The package provides classes for representing OAuth 2.0 credentials, such as ClientSecrets and UserCredential. It also provides methods for performing common tasks related to OAuth 2.0 authentication, such as generating authorization URLs and exchanging authorization codes for access tokens. reference to the library is [here](https://developers.google.com/api-client-library/dotnet/guide/aaa_oauth).
 
-###Google.Apis.Calendar.v3 
+### Google.Apis.Calendar.v3 
 
 The Google.Apis.Calendar.v3 package is a C# package that provides classes and methods for interacting with the Google Calendar API. The Google Calendar API allows developers to integrate their applications with Google Calendar, allowing them to create, read, update, and delete events on a user's Google Calendar.
 
@@ -72,7 +72,7 @@ The Google.Apis.Calendar.v3 package provides classes for representing the variou
 
 In addition, the package provides a CalendarService class that can be used to access the API's various endpoints and perform actions on a user's calendar. For example, the CalendarService class provides methods for creating, updating, and deleting events, as well as methods for managing calendars and calendar lists. reference to the library is [here](https://googleapis.dev/dotnet/Google.Apis.Calendar.v3/latest/api/Google.Apis.Calendar.v3.html).
 
-###Google.Apis.Calendar.v3.Data
+### Google.Apis.Calendar.v3.Data
 
 The Google.Apis.Calendar.v3.Data package is a C# package that provides classes for representing the data types used by the Google Calendar API. The Google Calendar API allows developers to integrate their applications with Google Calendar, allowing them to create, read, update, and delete events on a user's Google Calendar.
 
@@ -80,7 +80,7 @@ The Google.Apis.Calendar.v3.Data package provides classes for representing the v
 
 For example, an Event class may have properties such as Summary, Start, and End, which correspond to the summary, start time, and end time of an event on a user's calendar. A Calendar class may have properties such as Summary and TimeZone, which correspond to the summary and time zone of a calendar. reference to the library [here](https://googleapis.dev/dotnet/Google.Apis.Calendar.v3/latest/api/Google.Apis.Calendar.v3.Data.html).
 
-###Google.Apis.Services
+### Google.Apis.Services
 The Google.Apis.Services package is a C# package that provides a base class for accessing Google APIs. The package provides a BaseClientService class that can be used as the base class for a service that accesses a specific Google API.
 
 To use the BaseClientService class, a developer must create a class that derives from BaseClientService and provides the appropriate configuration for accessing the API. This derived class can then be used to access the API's various endpoints and perform actions on the API.
