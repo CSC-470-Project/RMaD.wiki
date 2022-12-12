@@ -12,19 +12,11 @@ The ability to receive notifications and calendar invites for package updates, i
 
 A database of all packages up to six months, allowing users to view past deliveries
 
-Support for up to 10 users, with the ability to create user groups for organizing and sending notifications
+Support for up to or exceeding 10 users
 
 An email alert system for notified users when a package is arriving.
 
 To use the application, users simply need to connect their email and the application will handle the rest. It is a simple and convenient way to stay on top of package deliveries.
-
-For now, the following can be altered to the user's preferences: 
-
-**Email notifications** - how often you want to be emailed, who will be emailed.
-
-**Calendar notifications** - where to send a calendar invite.
-
-**Groups** - what groups to assign emails from.
 
 # RMaD Features
 
